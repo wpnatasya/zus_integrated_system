@@ -1,0 +1,484 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap');
+
+/* ==========================================
+   ZUS COFFEE INTEGRATED MANAGEMENT SYSTEM
+   Global Brand Theme
+   ========================================== */
+
+:root {
+    --zus-blue: #00205B;
+    --zus-navy: #00205B;
+    --zus-dark-blue: #001638;
+    --zus-light-blue: #E9EEF5;
+    --zus-white: #FFFFFF;
+    --zus-background: #F8F7F2;
+    --zus-soft-background: #F0EFE9;
+    --zus-text: #00205B;
+    --zus-muted: #68717C;
+    --zus-border: #DADDDC;
+
+    --bs-primary: #00205B;
+    --bs-primary-rgb: 0, 32, 91;
+    --bs-link-color: #00205B;
+    --bs-link-hover-color: #001638;
+    --bs-border-radius: 2px;
+    --bs-border-radius-lg: 2px;
+}
+
+/* ==========================================
+   GLOBAL TYPOGRAPHY
+   ========================================== */
+
+body {
+    background: var(--zus-background) !important;
+    color: var(--zus-text) !important;
+    font-family: 'DM Sans', Arial, sans-serif !important;
+    -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 600;
+    letter-spacing: -0.4px;
+}
+
+.page-title {
+    color: var(--zus-navy) !important;
+    font-weight: 600 !important;
+    letter-spacing: -0.8px;
+}
+
+.text-primary {
+    color: var(--zus-navy) !important;
+}
+
+.text-muted,
+.text-secondary {
+    color: var(--zus-muted) !important;
+}
+
+/* ==========================================
+   NAVIGATION
+   ========================================== */
+
+.topbar,
+.navbar-dark,
+.sidebar {
+    background: var(--zus-navy) !important;
+    color: var(--zus-background) !important;
+}
+
+.topbar h4,
+.topbar small,
+.sidebar h4,
+.navbar-dark .navbar-brand {
+    color: var(--zus-background) !important;
+}
+
+.topbar .text-muted,
+.sidebar .text-muted,
+.navbar-dark .text-muted {
+    color: #D5DDEB !important;
+}
+
+.sidebar {
+    scrollbar-width: thin;
+    scrollbar-color: #526B94 transparent;
+}
+
+.sidebar .brand {
+    color: var(--zus-background);
+    font-weight: 600;
+    letter-spacing: -0.5px;
+}
+
+.sidebar a {
+    color: #DCE4F0;
+    border-radius: 2px !important;
+    transition: background 0.2s ease;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+    background: rgba(255, 255, 255, 0.12) !important;
+    color: var(--zus-background) !important;
+}
+
+.sidebar a.active {
+    box-shadow: inset 3px 0 0 #F8F7F2;
+}
+
+/* ==========================================
+   BRAND LOGO
+   ========================================== */
+
+.zus-logo {
+    width: 85px;
+    height: 85px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.zus-logo-large {
+    width: 180px;
+    max-width: 100%;
+    height: auto;
+}
+
+.zus-page-brand {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding-bottom: 20px;
+    margin-bottom: 25px;
+    border-bottom: 1px solid var(--zus-border);
+}
+
+.zus-page-brand-name {
+    color: var(--zus-navy);
+    font-size: 24px;
+    font-weight: 600;
+    letter-spacing: -0.7px;
+    line-height: 1.2;
+}
+
+.zus-page-brand-label {
+    color: var(--zus-muted);
+    font-size: 10px;
+    letter-spacing: 1.2px;
+    margin-top: 5px;
+}
+
+/* ==========================================
+   CARDS AND CONTENT PANELS
+   ========================================== */
+
+.card,
+.page-card,
+.stat-card,
+.dashboard-card,
+.summary-card,
+.chart-card,
+.form-card,
+.product-card,
+.reward-card,
+.challenge-card,
+.content-card,
+.section-card,
+.detail-card,
+.filter-card,
+.table-card {
+    background: var(--zus-white);
+    border-radius: 2px !important;
+    border: 1px solid var(--zus-border);
+    box-shadow: none !important;
+}
+
+.content-card,
+.form-card,
+.detail-card,
+.section-card,
+.filter-card,
+.table-card {
+    border: 1px solid var(--zus-border) !important;
+}
+
+.card-header {
+    background: var(--zus-background);
+    border-color: var(--zus-border);
+}
+
+/* ==========================================
+   BUTTONS
+   ========================================== */
+
+.btn {
+    border-radius: 2px !important;
+    font-weight: 500;
+    font-size: 13px;
+    transition: all 0.2s ease;
+}
+
+.btn-primary {
+    --bs-btn-bg: #00205B;
+    --bs-btn-border-color: #00205B;
+    --bs-btn-hover-bg: #001638;
+    --bs-btn-hover-border-color: #001638;
+    --bs-btn-active-bg: #001638;
+    --bs-btn-active-border-color: #001638;
+
+    background: var(--zus-navy) !important;
+    border-color: var(--zus-navy) !important;
+    color: var(--zus-background) !important;
+}
+
+.btn-primary:hover {
+    background: var(--zus-dark-blue) !important;
+    border-color: var(--zus-dark-blue) !important;
+}
+
+.btn-outline-primary {
+    color: var(--zus-navy) !important;
+    border-color: var(--zus-navy) !important;
+}
+
+.btn-outline-primary:hover {
+    background: var(--zus-navy) !important;
+    color: var(--zus-background) !important;
+}
+
+.btn-outline-secondary {
+    color: var(--zus-muted);
+    border-color: var(--zus-border);
+}
+
+.btn-outline-secondary:hover {
+    background: var(--zus-soft-background);
+    color: var(--zus-navy);
+    border-color: var(--zus-navy);
+}
+
+.btn-custom {
+    background: var(--zus-navy) !important;
+    color: var(--zus-background) !important;
+    border-radius: 2px !important;
+}
+
+.btn-custom:hover {
+    background: var(--zus-dark-blue) !important;
+}
+
+.bg-primary {
+    background-color: var(--zus-navy) !important;
+}
+
+/* ==========================================
+   FORM ELEMENTS
+   ========================================== */
+
+.form-control,
+.form-select {
+    background-color: var(--zus-white);
+    border: 1px solid var(--zus-border);
+    border-radius: 2px !important;
+    min-height: 42px;
+    font-size: 13px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--zus-navy) !important;
+    box-shadow: 0 0 0 3px rgba(0, 32, 91, 0.08) !important;
+}
+
+.form-control::placeholder {
+    color: #8B929A;
+}
+
+.form-label,
+.filter-label {
+    font-weight: 500;
+    color: var(--zus-navy);
+    font-size: 13px;
+}
+
+.form-check-input:checked {
+    background-color: var(--zus-navy);
+    border-color: var(--zus-navy);
+}
+
+.input-group-text {
+    background: var(--zus-background);
+    border-color: var(--zus-border);
+    color: var(--zus-navy);
+    border-radius: 2px;
+}
+
+/* ==========================================
+   DATA TABLES
+   ========================================== */
+
+.table {
+    --bs-table-hover-bg: #F8F7F2;
+    --bs-table-color: #343E4D;
+    margin-bottom: 0;
+}
+
+.table thead th {
+    background: var(--zus-navy) !important;
+    color: var(--zus-background) !important;
+    font-size: 11px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding: 15px;
+    white-space: nowrap;
+    border-color: var(--zus-navy);
+}
+
+.table tbody td {
+    padding: 15px;
+    vertical-align: middle;
+    border-color: var(--zus-border);
+    font-size: 13px;
+}
+
+.table-responsive {
+    border-radius: 2px;
+}
+
+/* ==========================================
+   ROLE INDICATORS
+   ========================================== */
+
+.role-badge {
+    border-radius: 2px !important;
+    font-size: 11px;
+    font-weight: 500;
+    padding: 6px 10px;
+    display: inline-block;
+}
+
+.role-badge.customer {
+    background: #E3F2FA !important;
+    color: #24749C !important;
+}
+
+.role-badge.manager {
+    background: #E9EEF5 !important;
+    color: #00205B !important;
+}
+
+.role-badge.admin {
+    background: #E6F2E9 !important;
+    color: #28734A !important;
+}
+
+/* ==========================================
+   PAGINATION
+   ========================================== */
+
+.page-link {
+    color: var(--zus-navy);
+    border-color: var(--zus-border);
+    font-size: 13px;
+}
+
+.page-link:hover {
+    background: var(--zus-soft-background);
+    color: var(--zus-navy);
+}
+
+.active > .page-link,
+.page-item.active .page-link {
+    background: var(--zus-navy) !important;
+    border-color: var(--zus-navy) !important;
+    color: var(--zus-background) !important;
+}
+
+/* ==========================================
+   PROGRESS BARS
+   ========================================== */
+
+.progress {
+    background: var(--zus-light-blue);
+    border-radius: 2px;
+}
+
+.progress-bar {
+    background: var(--zus-navy);
+}
+
+/* ==========================================
+   ALERTS AND INFORMATION PANELS
+   ========================================== */
+
+.alert {
+    border-radius: 2px !important;
+    font-size: 13px;
+}
+
+.info-panel,
+.archive-badge {
+    background: var(--zus-light-blue) !important;
+    color: var(--zus-navy) !important;
+}
+
+.modal-content {
+    border-radius: 2px;
+    border-color: var(--zus-border);
+}
+
+.modal-header,
+.modal-footer {
+    border-color: var(--zus-border);
+}
+
+/* ==========================================
+   IMAGES
+   ========================================== */
+
+.report-image,
+.product-image,
+.reward-image {
+    border-radius: 2px !important;
+}
+
+/* ==========================================
+   RESPONSIVE LAYOUT
+   ========================================== */
+
+@media (max-width: 768px) {
+
+    .zus-logo {
+        width: 60px;
+        height: 60px;
+    }
+
+    .zus-page-brand-name {
+        font-size: 19px;
+    }
+
+    .zus-page-brand-label {
+        font-size: 8px;
+        letter-spacing: 0.7px;
+    }
+
+    .container-main {
+        padding: 18px;
+    }
+
+    .table thead th,
+    .table tbody td {
+        padding: 12px;
+    }
+    /* Management Page Branding */
+
+.management-brand-logo {
+    width: 85px;
+    height: 85px;
+    object-fit: contain;
+    background: #F8F7F2;
+    padding: 5px;
+    border-radius: 2px;
+    flex-shrink: 0;
+}
+
+.topbar {
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.management-brand {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+@media (max-width: 768px) {
+    .management-brand-logo {
+        width: 65px;
+        height: 65px;
+    }
+}
+
+}
